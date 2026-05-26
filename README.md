@@ -19,7 +19,7 @@ npm install
 npm start
 ```
 
-เปิดเบราว์เซอร์: http://localhost:3000
+เปิดเบราว์เซอร์: http://localhost:3001
 
 **ค่าเริ่มต้น:** username `admin` / password `admin123` (แก้ใน `.env`)
 
